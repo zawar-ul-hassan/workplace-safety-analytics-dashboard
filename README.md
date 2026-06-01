@@ -6,6 +6,7 @@ A Power BI Project by Zawar
 I created this Health & Safety Report dashboard to analyze workplace safety performance and understand how incidents, injuries, and near misses evolve over time. My goal was to build a clear, interactive report that helps organizations identify risks early, improve safety practices, and make data‑driven decisions.
 
 This dashboard brings together key safety metrics — total incidents, injuries, lost hours, near misses, and vehicle incidents — and visualizes them across months, locations, and business units. Through structured data modeling, DAX calculations, and clean visual design, I transformed raw safety data into meaningful insights.
+
 🎯 Key Features
 Monthly Trends: Track incidents, injuries, lost hours, near misses, and vehicle incidents from January to December.
 
@@ -29,4 +30,5 @@ Added slicers for dynamic filtering
 Visualized incident distribution across locations and business units
 
 🚀 Purpose
+
 This project reflects my approach as a data analyst: turning raw operational data into a clear narrative that helps organizations improve safety, reduce incidents, and build a stronger safety culture.
